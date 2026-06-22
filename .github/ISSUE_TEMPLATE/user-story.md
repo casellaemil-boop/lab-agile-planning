@@ -1,6 +1,6 @@
 ---
 name: User Story
-about: Hands-on Lab
+about: This template is for creating user stories
 title: ''
 labels: ''
 assignees: ''
